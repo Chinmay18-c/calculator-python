@@ -13,6 +13,7 @@ Features:
 - Looping and input handling with functions
 
 Preview:
+```
  _____________________
 |  _________________  |
 | |              0. | |
@@ -27,6 +28,8 @@ Preview:
 | | . | 0 | = | | / | |
 | |___|___|___| |___| |
 |_____________________|
+
+```
 
 How to Run:
 1. Make sure Python is installed.
